@@ -1,1 +1,1 @@
-![Simple Logging Client Design](https://1drv.ms/u/s!AokikV_R4sMl6Hr1aFuhTilCUhdr?e=PEgbJe)
+![Simple Logging Client Design](https://cgufeg.ch.files.1drv.com/y4mO_Yq_sKBabT4egaSlQdg5wMG1RBGXtv1UUwy-lW-oiVLg47dKLHRh5ippTsSFt1SOT4QZ6lQ0xNnXuvdzZ5byJ6DZV2Ga3oIO0GXBs21hAE2-CKPz8V_UBpc_k2TwSJDwNcXN9qUQtW0WeP25IvtWW5OIlOWhSQBq-xoNCXCU3sp400XwEgDPKifiEUJmkCs8oP2IZuNba9pwKKIDKPMrQ?width=1353&height=696&cropmode=none)
